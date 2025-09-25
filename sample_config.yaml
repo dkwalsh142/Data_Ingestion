@@ -1,0 +1,7 @@
+# NNML ingestion config (local testing)
+project_root: /Users/declanwalsh/Desktop/nnml_test
+layers: [bronze, silver, gold]
+user_agent: Mozilla/5.0 (Macintosh; Intel Mac OS X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome Safari
+timeout_sec: 120
+chunk_size: 1048576
+ffprobe_path: ffprobe
